@@ -18,7 +18,7 @@ ComfyUI workflow collection for various video and image generation pipelines.
 | C-TI2I | Text/Image-to-Image | ✅ Active |
 | C-WLTX | Wan + LTX Hybrid | ❌ Deprecated |
 
-## LTX 2 (`ltx2/`)
+## LTX 2 (`C-LTX2/`)
 
 One folder for all LTX 2 workflows: the old LTX 2 (1.0) file, the LTX 2.3 history and the current LTX 2.3/2.5-compatible OmniForge. Latest: `DaSiWa LTX OmniForge C-LTX2-53.json`.
 
