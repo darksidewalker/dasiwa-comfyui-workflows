@@ -11,7 +11,7 @@ ComfyUI workflow collection for various video and image generation pipelines.
 | C-EX | Experimental | ❌ Deprecated |
 | C-FLF2V | Frame-to-Video | ❌ Deprecated |
 | C-I2V | Image-to-Video | ❌ Deprecated |
-| ltx2 | Lightricks LTX 2 (2.3 and 2.5 compatible) | ✅ Active |
+| C-LTX2 | Lightricks LTX 2 (2.3 and 2.5 compatible) | ✅ Active |
 | C-MMH3 | MiniMax H3 | ✅ Active |
 | C-S2V | Scene-to-Video | ❌ Deprecated |
 | C-SVI | WAN 2.2 with SVI 2.0 | ✅ Active |
